@@ -1,5 +1,4 @@
 **English** | **[中文](./README.zh-CN.md)**
-
 # CBT Therapy Simulator
 
 A Pokemon-style JRPG educational simulation game based on **Cognitive Behavioral Therapy (CBT)**. Play as a psychotherapist, engage in dialogue with virtual patients, choose treatment strategies, and help patients identify cognitive distortions to achieve psychological growth.
